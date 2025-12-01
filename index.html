@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afrirobot</title>
+    <link class="logo" rel="icon" href="logo.png" type="image/x-icon">
+    <!-- box-icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- custom css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <!-- Black Blur Overlay -->
+    <div class="blur-overlay"></div>
+
+    
+    <!-- Background orbiting animation -->
+    <div class="background-animation">
+        <div class="orbit-ring orbit-ring-1">
+            <div class="orbit-icon"><i class='bx bx-code-alt'></i></div>
+            <div class="orbit-icon"><i class='bx bx-paint'></i></div>
+            <div class="orbit-icon"><i class='bx bx-video'></i></div>
+            <div class="orbit-icon"><i class='bx bx-cog'></i></div>
+        </div>
+        <div class="orbit-ring orbit-ring-2">
+            
+            
+        </div>
+        <div class="orbit-ring orbit-ring-3">
+            <div class="orbit-icon"><i class='bx bx-cloud'></i></div>
+            <div class="orbit-icon"><i class='bx bx-chip'></i></div>
+            <div class="orbit-icon"><i class='bx bx-game'></i></div>
+            <div class="orbit-icon"><i class='bx bx-bot'></i></div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Half-Page Order Modal -->
+    <div class="half-page-modal" id="halfPageModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Place Your Order</h3>
+                <span class="close-modal" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="service-info">
+                    <i class='' id="modalIcon"></i>
+                    <h4 id="modalTitle">Service Title</h4>
+                    <p id="modalDescription">Service description will appear here</p>
+                </div>
+                
+                <!-- Service Selection Section -->
+                <div class="service-selection" id="serviceSelection">
+                    <!-- Content will be dynamically generated based on service -->
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary" id="orderSummary">
+                    <h4>Order Summary</h4>
+                    <div class="summary-items" id="summaryItems">
+                        <!-- Summary items will be added here -->
+                    </div>
+                    <div class="total-price">
+                        <strong>Total: $<span id="totalAmount">0</span></strong>
+                    </div>
+                </div>
+
+                <form class="order-form" id="orderForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Project Details & Requirements" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-order-btn">Submit Order Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <!-- header design -->
+    <header class="header">
+         <a href="#" class="logo">Afrirobot</a>
+
+         <i class='bx bx-menu' id="menu-icon"></i>
+
+         <nav class="navbar">
+             <a href="#home" class="active">Home</a>
+             <a href="#about">About</a>
+             <a href="#services">Services</a>
+             <a href="#skills">Skill</a>
+             <a href="#portfolio">Portfolio</a>
+             <a href="#contact">Contact</a>
+         </nav>
+    </header> 
+
+    <!-- home section design -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <br><h1>Design, Edit, Develop.</br> Hire top talent today!</h1> 
+            <h3>Offering <span class="multiple-text"></span></h3>
+            <p>with a simple package deal.</p>
+
+
+            <div class="social-media">
+                <a href="https://www.linkedin.com/company/afrirobot"><i class='bx bxl-linkedin-square'></i></a>
+                <a href="https://www.instagram.com/afrirobot"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="https://www.youtube.com/@Afrirobot"><i class='bx  bxl-youtube'></i></a>
+                <a href="https://t.me/afrirobot"><i class='bx  bxl-telegram'></i></a>
+            </div>
+            <a href="#" class="btn order-now-btn" id="homeOrderBtn">Order Now </a>
+        </div>
+        <div class="home-img">
+            <img src="logo.png" alt="">
+        </div> 
+    </section>
+
+
+
+
+
+<!-- Add this section after the Skills section in your index.html -->
+<section class="tools" id="tools">
+    <h2 class="heading">Our <span>Clients</span></h2>
+    <div class="tools-container">
+        <div class="tools-track">
+            <!-- Logo items will be dynamically added here -->
+        </div>
+    </div>
+</section>
+
+    
+
+<!-- about section design -->
+<section class="about" id="about">
+    <div class="about-content">
+        <h2 class="heading"><center>About <span>us</span></h2></center>
+        <center><h3>Information Technology Company</h3></center>
+        
+        <div class="text-content">
+            <p class="text">Afrirobot is a technology studio that blends innovation and design. 
+                We focus on creating top notch motion graphics, futuristic visuals, 
+                and smart software that take ideas and brands to new heights. With a unique mix of artistry and technology, 
+                we develop solutions that inspire, engage, and connect with people from different cultures.</p>
+            
+            <!-- Centered Image with Enhanced Animation -->
+            <div class="about-img-container">
+                <div class="tech-animation">
+                    <img src="cf.gif" alt="About Afrirobot" class="about-image">
+                    
+                    
+                </div>
+            </div>
+            
+            <p class="text">Our mission is to help brands, creators, and organizations stand out in a fast changing digital landscape. 
+                Whether it's telling immersive stories through motion graphics,
+                developing innovative design concepts, or creating custom software, 
+                Afrirobot pushes limits to bring futuristic ideas into reality.</p>
+            
+            <p class="moreText">At the core of our philosophy is the belief that technology should feel human,
+                art should feel alive, and innovation should feel timeless. 
+                This vision drives us to create experiences that resonate emotionally with people while reflecting the boldness of the future.</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <!-- services section design -->
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+        <div class="services-container">
+            <div class="services-box"> 
+                  <i class='bx bx-pencil'></i>
+                 <h3>Graphic Design</h3>
+                  <p>We design custom, creative graphic solutions that enhance your brand and deliver visuals that truly stand out.</p>
+                  <div class="service-features">
+                    <span><i class='bx bx-check'></i> Logo Design</span>
+                    <span><i class='bx bx-check'></i> Brand Identity</span>
+                    <span><i class='bx bx-check'></i> Social Media Graphics</span>
+                </div>
+                <div class="pricing-info">
+                    <span class="price-tag">From $15/design</span>
+                </div>
+                     <a href="#" class="btn order-btn" data-service="graphic-design" data-icon="bx bx-code-alt">Order Now</a>
+                    </div>
+             <div class="services-box">
+                  <i class='bx bx-video'  style='color:#0cf'></i> 
+                 <h3>Video Editing</h3>
+                 <p>We create custom, dynamic video edits that elevate your brand and drive engagement. Experience visuals that truly stand out.</p>
+                 <div class="service-features">
+                    <span><i class='bx bx-check'></i> Color Correction</span>
+                    <span><i class='bx bx-check'></i> Motion Graphics</span>
+                    <span><i class='bx bx-check'></i> Sound Design</span>
+                </div>
+                 <div class="pricing-info">
+                    <span class="price-tag">From $25/video</span>
+                </div>
+                 <a href="#" class="btn order-btn" data-service="video-editing" data-icon="bx bx-paint">Order Now</a>
+                </div>    
+                    <div class="services-box">
+                        <i class='bx bx-code-alt' ></i>
+                        <h3>Tech Dev</h3>
+                        <p>We create custom, innovative tech solutions that elevate your business. Experience technology that truly stands out.</p>
+                        <div class="service-features">
+                    <span><i class='bx bx-check'></i> Responsive Design</span>
+                    <span><i class='bx bx-check'></i> E-commerce Solutions</span>
+                    <span><i class='bx bx-check'></i> SEO Optimization</span>
+                </div>
+                 <div class="pricing-info">
+                    <span class="price-tag">From $300/project</span>
+                </div>
+                <a href="#" class="btn order-btn" data-service="tech-development" data-icon="bx bx-bar-chart-alt">Order Now</a>                   
+                </div>
+        </div>
+    </section>
+
+    
+
+
+
+
+
+
+
+<!-- skills section design -->
+<section class="skills" id="skills">
+    <div class="skills_section">
+        <div class="skills_head">
+            <h2 class="heading">Our <span>Skills</span></h2>
+         
+        </div>
+
+        <div class="skills_main_enhanced">
+            <!-- Technical Skills -->
+            <div class="skill-category technical">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class='bx bx-code-alt' style='color:rgb(255, 255, 255)'></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>Programming Skills</h3>
+                        <span>Development & Programming</span>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">HTML/CSS/JAVASCRIPT</span>
+                        <span class="skill-percentage">100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="98" data-skill="html-css"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">REACT/TYPESCRIPT/PHP</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="87" data-skill="javascript"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">PYTHON/BASH/SQL</span>
+                        <span class="skill-percentage">87%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="92" data-skill="python"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">JAVA/C++/C#</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80" data-skill="react"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Design Skills -->
+            <div class="skill-category design">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class='bx bx-palette' style='color:rgb(255, 255, 255)'></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>Design Skills</h3>
+                        <span>Visual & Creative</span>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Graphic Design</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90" data-skill="graphic-design"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Video Editing</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85" data-skill="video-editing"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">UI/UX Design</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95" data-skill="ui-ux"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Motion Graphics</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90" data-skill="motion-graphics"></div>
+                    </div>
+                </div>
+            </div>
+
+
+
+             <!-- Technical Skills -->
+            <div class="skill-category design">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class='bx bx-brain' style='color:rgb(255, 255, 255)'></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>Technical Skills</h3>
+                        <span>Builds & Delivers</span>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Front-end/Back-end</span>
+                        <span class="skill-percentage">100%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="100" data-skill="graphic-design"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Cybersecurity/Ethical Hacking</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75" data-skill="video-editing"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Creative Branding/Marketing</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95" data-skill="ui-ux"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">AI/Automation</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80" data-skill="motion-graphics"></div>
+                    </div>
+                </div>
+            </div>
+
+
+            
+            <!-- Soft Skills -->
+            <div class="skill-category soft">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class='bx bx-group' style='color:rgb(255, 255, 255)'></i>
+                    </div>
+                    <div class="category-title">
+                        <h3>Soft Skills</h3>
+                        <span>Professional & Personal</span>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Communication/Collaboration</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95" data-skill="communication"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Teamwork/Adaptability</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95" data-skill="teamwork"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Problem Solving/Innovation</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80" data-skill="problem-solving"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">Attention to Detail/Flexible Workflow</span>
+                        <span class="skill-percentage">87%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="100" data-skill="self-motivation"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+ <!-- portfolio section design -->
+<section class="portfolio" id="portfolio">
+    <h2 class="heading">Our <span>Portfolio</span></h2>
+    
+    <div class="portfolio-categories-container">
+        <!-- Graphic Design Portfolio -->
+        <div class="portfolio-category-box" data-category="graphic-design">
+            <div class="category-icon">
+                <i class='bx bx-pencil'></i>
+            </div>
+            <h3>Graphic Design</h3>
+            <p>View our creative design projects including social media graphics, thumbnails, and advertisements</p>
+            <div class="portfolio-preview">
+                <div class="preview-item">
+                    <span>Instagram Posts</span>
+                </div>
+                <div class="preview-item">
+                    <span>Thumbnails</span>
+                </div>
+                <div class="preview-item">
+                    <span>Ad Designs</span>
+                </div>
+            </div>
+            <a href="#" class="btn view-portfolio-btn" data-category="graphic-design">View Design Portfolio</a>
+        </div>
+
+        <!-- Video Editing Portfolio -->
+        <div class="portfolio-category-box" data-category="video-editing">
+            <div class="category-icon">
+                <i class='bx bx-video'></i>
+            </div>
+            <h3>Video Editing</h3>
+            <p>Explore our video editing projects for short-form and long-form content</p>
+            <div class="portfolio-preview">
+                <div class="preview-item">
+                    <span>Short Form</span>
+                </div>
+                <div class="preview-item">
+                    <span>Long Form</span>
+                </div>
+            </div>
+            <a href="#" class="btn view-portfolio-btn" data-category="video-editing">View Video Portfolio</a>
+        </div>
+
+        <!-- Tech Development Portfolio -->
+        <div class="portfolio-category-box" data-category="tech-development">
+            <div class="category-icon">
+                <i class='bx bx-code-alt'></i>
+            </div>
+            <h3>Tech Development</h3>
+            <p>Discover our development projects including web apps, mobile apps, AI, and security solutions</p>
+            <div class="portfolio-preview">
+                <div class="preview-item">
+                    <span>Web Dev</span>
+                </div>
+                <div class="preview-item">
+                    <span>Mobile Dev</span>
+                </div>
+                <div class="preview-item">
+                    <span>AI Dev</span>
+                </div>
+                <div class="preview-item">
+                    <span>Security Dev</span>
+                </div>
+            </div>
+            <a href="#" class="btn view-portfolio-btn" data-category="tech-development">View Tech Portfolio</a>
+        </div>
+    </div>
+</section>
+
+    <!-- contact section design -->
+<section class="contact" id="contact">
+    <div class="contact-container">
+        <h2 class="heading">Contact <span>Us</span></h2>
+      
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class='bx bx-envelope'></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email Us</h4>
+                        <p>afrirobot@gmail.com</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class='bx bx-phone'></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Call Us</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class='bx bx-map'></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Visit Us</h4>
+                        <p>Ethiopia, Addis Ababa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="031cccab-56d5-46ea-817e-f3d85d257746">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                
+                <div class="form-grid">
+                    <div class="input-group">
+                        <input type="text" name="name" placeholder=" " required>
+                        <label>Full Name</label>
+                        <div class="input-line"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="email" name="email" placeholder=" " required>
+                        <label>Email Address</label>
+                        <div class="input-line"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="tel" name="phone" placeholder=" ">
+                        <label>Phone Number</label>
+                        <div class="input-line"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="text" name="subject" placeholder=" " required>
+                        <label>Subject</label>
+                        <div class="input-line"></div>
+                    </div>
+                </div>
+                
+                <div class="input-group full-width">
+                    <textarea name="message" rows="5" placeholder=" " required></textarea>
+                    <label>Your Message</label>
+                    <div class="input-line"></div>
+                </div>
+                
+                <button type="submit" class="btn submit-btn">
+                    <h4>Send Message</h4>
+                    
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+    <!-- footer design -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 by Afrirobot | All Reserved.</p>
+        </div>
+
+        
+    </footer>
+
+
+
+    
+    <!-- Add this RIGHT BEFORE the closing </body> tag, after your existing modals -->
+
+<!-- Portfolio Showcase Half-Page Modal -->
+<div class="half-page-modal" id="portfolioShowcaseModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3>Portfolio Showcase</h3>
+            <span class="close-modal" id="closeShowcaseModal">&times;</span>
+        </div>
+        
+        <div class="modal-body">
+            <div class="showcase-category-selector">
+                <button class="category-btn active" data-category="graphic-design">
+                    <i class='bx bx-pencil'></i>
+                    Graphic Design
+                </button>
+                <button class="category-btn" data-category="video-editing">
+                    <i class='bx bx-video'></i>
+                    Video Editing
+                </button>
+                <button class="category-btn" data-category="tech-development">
+                    <i class='bx bx-code-alt'></i>
+                    Tech Dev
+                </button>
+            </div>
+            
+            <div class="showcase-content">
+                <!-- Graphic Design Showcase -->
+                <div class="showcase-category active" id="graphic-design-showcase">
+                    <div class="portfolio-category-info">
+                        <i class='bx bx-pencil'></i>
+                        <h4>Graphic Design Portfolio</h4>
+                        <p>Creative visual designs that capture attention and communicate effectively</p>
+                    </div>
+                    
+                    <div class="showcase-items">
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="logo1.jpg" alt="Instagram Posts" onerror="this.src='https://via.placeholder.com/300x200/0cf/000?text=Instagram+Posts'">
+                                <div class="item-overlay">
+                                    <button class="view-btn" data-type="image">
+                                        <i class='bx bx-zoom-in'></i> View Full Size
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>Instagram Posts</h5>
+                                <p>Social media graphics designed for engagement and brand awareness</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Custom Designs</span>
+                                    <span><i class='bx bx-check'></i> Brand Consistency</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="thumbnail.jpg" alt="YouTube Thumbnails" onerror="this.src='https://via.placeholder.com/300x200/0cf/000?text=YouTube+Thumbnails'">
+                                <div class="item-overlay">
+                                    <button class="view-btn" data-type="image">
+                                        <i class='bx bx-zoom-in'></i> View Full Size
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>YouTube Thumbnails</h5>
+                                <p>High-click-through-rate thumbnail designs that drive views</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> High CTR</span>
+                                    <span><i class='bx bx-check'></i> Engaging Visuals</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="ads-preview.jpg" alt="Ad Designs" onerror="this.src='https://via.placeholder.com/300x200/0cf/000?text=Ad+Designs'">
+                                <div class="item-overlay">
+                                    <button class="view-btn" data-type="image">
+                                        <i class='bx bx-zoom-in'></i> View Full Size
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>Advertisement Designs</h5>
+                                <p>Professional ad creatives for digital marketing campaigns</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Conversion Focused</span>
+                                    <span><i class='bx bx-check'></i> Multi-Platform</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Editing Showcase -->
+                <div class="showcase-category" id="video-editing-showcase">
+                    <div class="portfolio-category-info">
+                        <i class='bx bx-video'></i>
+                        <h4>Video Editing Portfolio</h4>
+                        <p>Professional video content that tells compelling stories and drives engagement</p>
+                    </div>
+                    
+                    <div class="showcase-items">
+                        <!-- Short Form Videos -->
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="short.jpg" alt="Short Form Video Preview" class="video-thumbnail">
+                                <div class="item-overlay">
+                                    <a href="https://youtu.be/4WKgthPO8l8?si=lwG5m4abJPf2M9gN" class="view-btn" target="_blank" rel="noopener noreferrer">
+                                        <i class='bx bx-play'></i> Watch Video
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>Short Form Videos</h5>
+                                <p>Engaging Reels, TikTok, and Shorts content with dynamic editing</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Fast-paced Editing</span>
+                                    <span><i class='bx bx-check'></i> Trend Integration</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Long Form Videos -->
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="long.jpg" alt="Long Form Video Preview" class="video-thumbnail">
+                                <div class="item-overlay">
+                                    <a href="https://youtu.be/qqVyPIDcqmw?si=hL8tQUse-qBKZmQ6" class="view-btn" target="_blank" rel="noopener noreferrer">
+                                        <i class='bx bx-play'></i> Watch Video
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>Long Form Videos</h5>
+                                <p>Detailed YouTube tutorials, documentaries, and presentations</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Professional Narration</span>
+                                    <span><i class='bx bx-check'></i> Detailed Content</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tech Development Showcase -->
+                <div class="showcase-category" id="tech-development-showcase">
+                    <div class="portfolio-category-info">
+                        <i class='bx bx-code-alt'></i>
+                        <h4>Tech Development Portfolio</h4>
+                        <p>Innovative technology solutions built with modern frameworks and best practices</p>
+                    </div>
+                    
+                    <div class="showcase-items">
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="web-dev-preview.jpg" alt="Web Development" onerror="this.src='https://via.placeholder.com/300x200/0cf/000?text=Web+Development'">
+                                <div class="item-overlay">
+                                    <button class="view-btn" data-type="project" data-project="web-development">
+                                        <i class='bx bx-link-external'></i> View Project
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>Web Development</h5>
+                                <p>Responsive websites and web applications with modern technologies</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Responsive Design</span>
+                                    <span><i class='bx bx-check'></i> Fast Loading</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="mobile-dev-preview.jpg" alt="Mobile Development" onerror="this.src='https://via.placeholder.com/300x200/0cf/000?text=Mobile+Development'">
+                                <div class="item-overlay">
+                                    <button class="view-btn" data-type="project" data-project="mobile-development">
+                                        <i class='bx bx-link-external'></i> View Project
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>Mobile Development</h5>
+                                <p>Cross-platform mobile applications for iOS and Android</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Cross-Platform</span>
+                                    <span><i class='bx bx-check'></i> Native Performance</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="ai-dev-preview.jpg" alt="AI Development" onerror="this.src='https://via.placeholder.com/300x200/0cf/000?text=AI+Development'">
+                                <div class="item-overlay">
+                                    <button class="view-btn" data-type="project" data-project="ai-development">
+                                        <i class='bx bx-link-external'></i> View Project
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>AI Development</h5>
+                                <p>Machine learning models and AI-powered solutions</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Machine Learning</span>
+                                    <span><i class='bx bx-check'></i> Data Analysis</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="showcase-item">
+                            <div class="item-preview">
+                                <img src="security-dev-preview.jpg" alt="Security Development" onerror="this.src='https://via.placeholder.com/300x200/0cf/000?text=Security+Development'">
+                                <div class="item-overlay">
+                                    <button class="view-btn" data-type="project" data-project="security-development">
+                                        <i class='bx bx-link-external'></i> View Project
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-info">
+                                <h5>Security Development</h5>
+                                <p>Secure systems and vulnerability assessment solutions</p>
+                                <div class="item-features">
+                                    <span><i class='bx bx-check'></i> Security Audits</span>
+                                    <span><i class='bx bx-check'></i> Encryption</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<!-- Image Full Size Modal -->
+<div class="image-modal" id="imageModal">
+    <div class="image-modal-content">
+        <span class="close-image-modal">&times;</span>
+        <img id="fullSizeImage" src="" alt="Full Size Image">
+        <div class="image-info">
+            <h4 id="imageTitle">Image Title</h4>
+            <p id="imageDescription">Image description will appear here</p>
+        </div>
+    </div>
+</div>
+
+    <!-- scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- typed js -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <!-- custom js -->
+    <script src="script.js"></script>
+
+  
+
+
+
+
+
+
+
+
+
+    
+
+
+    
+</body>
+</html>
